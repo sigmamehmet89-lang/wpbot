@@ -1,0 +1,23 @@
+{
+  "name": "nasty-coc-bot",
+  "version": "1.0.0",
+  "description": "Nasty Hub Clash of Clans WhatsApp Botu",
+  "author": "Sigma",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder"
+  },
+  "dependencies": {
+    "axios": "^1.16.1",
+    "express": "^5.2.1",
+    "puppeteer": "^25.0.4",
+    "qrcode": "^1.5.4",
+    "qrcode-terminal": "^0.12.0",
+    "socket.io": "^4.8.3",
+    "whatsapp-web.js": "^1.34.7"
+  },
+  "devDependencies": {
+    "electron-builder": "^24.9.1"
+  }
+}
